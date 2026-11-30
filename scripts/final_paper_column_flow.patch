@@ -1,0 +1,9 @@
+--- a/manuscript/main.tex
++++ b/manuscript/main.tex
+@@ -6 +6 @@
+-\usepackage{float,balance}
++\usepackage{float}
+--- a/manuscript/body.tex
++++ b/manuscript/body.tex
+@@ -175 +174,0 @@
+-\balance
